@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b20">
+<title>Merry Christmas ນາງຫຼ້າ ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#ffd98a;--red:#e64b65;--cream:#fff5e5;--glass:rgba(255,255,255,.1)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;overflow-x:hidden;color:var(--cream);font-family:"Noto Sans Lao",sans-serif;background:radial-gradient(ellipse at 50% 0%,#174b49 0%,#09282d 44%,#06151f 100%)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(#fff 1px,transparent 1.5px);background-size:42px 42px;opacity:.2}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:20}
+.flake{position:absolute;top:-20px;color:#fff;animation:snowfall linear infinite;text-shadow:0 0 9px #fff}
+@keyframes snowfall{to{transform:translate(var(--wind),110vh) rotate(360deg)}}
+.wrap{width:min(1120px,92%);margin:auto;position:relative;z-index:2}
+header{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
+.logo{font-size:13px;letter-spacing:.16em;color:#ffe0a6}.logo b{color:#ff8295}
+.pill{font-size:12px;border:1px solid #ffffff35;border-radius:30px;padding:8px 14px;background:#ffffff0c;backdrop-filter:blur(12px)}
+.hero{text-align:center;padding:34px 0 8px}
+.kicker{color:#ffdda1;font-size:13px;letter-spacing:.12em}
+h1{font-size:clamp(34px,6vw,65px);line-height:1.35;margin:10px 0;color:#fff2d8;text-shadow:0 5px 35px #ffcb7850}
+h1 span{color:#ff9cab}
+.sub{font-size:14px;line-height:2;color:#d7e9df;max-width:620px;margin:0 auto}
+.scene{display:grid;grid-template-columns:1fr .82fr;gap:40px;align-items:center;margin:36px auto 30px;max-width:920px}
+.tree-stage{position:relative;min-height:510px;display:flex;align-items:center;justify-content:center;perspective:1000px}
+.tree{position:relative;width:390px;height:470px;filter:drop-shadow(0 25px 25px #0007);transform-style:preserve-3d;animation:sway 6s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotateY(-5deg) rotateZ(-1deg)}50%{transform:rotateY(5deg) rotateZ(1deg)}}
+.layer{position:absolute;left:50%;transform:translateX(-50%);width:0;height:0;border-left:solid transparent;border-right:solid transparent;border-bottom:solid #176b50;filter:drop-shadow(0 7px 2px #042f2a)}
+.l1{top:15px;border-left-width:80px;border-right-width:80px;border-bottom-width:145px}
+.l2{top:95px;border-left-width:125px;border-right-width:125px;border-bottom-width:175px;border-bottom-color:#0e5b46}
+.l3{top:190px;border-left-width:170px;border-right-width:170px;border-bottom-width:195px;border-bottom-color:#0a4d3e}
+.trunk{position:absolute;top:375px;left:50%;transform:translateX(-50%);width:55px;height:75px;background:linear-gradient(90deg,#613b2a,#a56b42,#563322);border-radius:5px}
+.star{position:absolute;top:-8px;left:50%;transform:translateX(-50%);font-size:55px;color:#ffe28b;text-shadow:0 0 12px #ffe28b,0 0 35px #ffb83d;z-index:3;animation:shine 1.7s infinite alternate}
+@keyframes shine{to{filter:brightness(1.7);transform:translateX(-50%) scale(1.12)}}
+.garland{position:absolute;left:50%;top:85px;width:300px;height:290px;transform:translateX(-50%);border-bottom:3px dotted #f5d18c;border-radius:50%;opacity:.8}
+.ornament{position:absolute;width:25px;height:25px;border-radius:50%;border:2px solid #ffffff8c;box-shadow:inset -5px -5px 7px #0005,0 0 16px currentColor;cursor:pointer;z-index:4;transition:.25s}
+.ornament:before{content:"";position:absolute;width:7px;height:5px;border:1px solid #d8c28c;border-bottom:0;left:7px;top:-6px;border-radius:4px 4px 0 0}
+.ornament:hover{transform:scale(1.35) translateZ(20px)}
+.o1{top:108px;left:48%;background:#e94d66;color:#ff7186}.o2{top:180px;left:27%;background:#f6c85e;color:#ffe08a}.o3{top:220px;left:68%;background:#55c6bb;color:#78fff1}.o4{top:286px;left:38%;background:#d95c89;color:#ff87bd}.o5{top:322px;left:62%;background:#f5c65c;color:#ffe08a}.o6{top:145px;left:72%;background:#e94d66;color:#ff7186}
+.tree-lights{position:absolute;inset:80px 42px 85px;pointer-events:none;background:radial-gradient(circle,#ffe9a9 1px,transparent 3px);background-size:37px 42px;opacity:.75;mask-image:linear-gradient(transparent,#000 10%,#000 90%,transparent)}
+.gift{position:absolute;bottom:3px;right:15px;font-size:70px;cursor:pointer;filter:drop-shadow(0 12px 12px #0008);animation:bounce 2s infinite}
+@keyframes bounce{50%{transform:translateY(-10px) rotate(4deg)}}
+.side-card{padding:26px;border-radius:26px;border:1px solid #ffffff27;background:linear-gradient(145deg,#ffffff19,#ffffff08);box-shadow:0 25px 65px #0005,inset 0 1px #ffffff25;backdrop-filter:blur(18px)}
+.side-card h2{font-size:22px;color:#ffcf8b;margin:0 0 12px}
+.side-card p{font-size:13px;line-height:2;color:#d9e9e1}
+.hint{display:inline-block;color:#ffe1a3;font-size:11px;border:1px solid #ffdf9b55;border-radius:20px;padding:7px 12px;margin:8px 0 18px}
+.photo{width:100%;border-radius:18px;display:block;aspect-ratio:4/3;object-fit:cover;border:3px solid #ffffff35;box-shadow:0 12px 35px #0006}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:17px}
+button{font:inherit;color:#fff;border:0;border-radius:99px;padding:12px 17px;cursor:pointer;transition:.25s}
+button:hover{transform:translateY(-3px);filter:brightness(1.12)}
+.btn-red{background:linear-gradient(135deg,#f06b7b,#b72d50);box-shadow:0 9px 25px #c43b5a66}
+.btn-glass{background:#ffffff12;border:1px solid #ffffff36}
+.bottom{text-align:center;padding:18px 0 60px;color:#b9d3ca;font-size:11px}
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;padding:20px;background:#020b10c9;backdrop-filter:blur(12px);z-index:50}
+.modal.show{display:flex}
+.modal-box{position:relative;max-width:480px;width:100%;text-align:center;padding:35px 28px;border:1px solid #ffffff45;border-radius:28px;background:linear-gradient(145deg,#174b45,#18283b);box-shadow:0 25px 90px #000b}
+.modal-box .big{font-size:54px}.modal-box h3{color:#ffcf8b;font-size:23px;margin:8px 0}.modal-box p{line-height:2;font-size:14px;color:#e4eee7}
+.close{position:absolute;right:14px;top:12px;background:#ffffff15;padding:5px 12px}
+.musicbar{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:10px;padding:9px 13px;border:1px solid #ffffff35;border-radius:99px;background:#061a20d9;backdrop-filter:blur(15px);box-shadow:0 12px 35px #0007;white-space:nowrap}
+.musicbar button{padding:8px 14px;background:linear-gradient(135deg,#e96b7d,#a92e52);font-size:12px}
+.musicbar span{font-size:11px;color:#f6e5ce}
+.credit{font-size:10px;color:#a9c2b8;margin-top:10px}
+@media(max-width:760px){header{padding:18px 0}.scene{grid-template-columns:1fr;gap:8px;margin-top:18px}.tree-stage{min-height:470px;transform:scale(.92);margin:-8px 0}.tree{transform:scale(.92)}.side-card{max-width:460px;margin:auto}.hero{padding-top:24px}.pill{font-size:10px}}
+@media(max-width:420px){.tree-stage{transform:scale(.78);margin:-45px 0;min-height:410px}.side-card{padding:20px}.musicbar span{display:none}}
+</style>
+</head>
+<body>
+<div class="snow" id="snow"></div>
+<div class="wrap">
+<header><div class="logo">MERRY <b>CHRISTMAS</b> ✦</div><div class="pill">A little surprise for you ♡</div></header>
+<section class="hero">
+<div class="kicker">✧ ຂອງຂວັນພິເສດສຳລັບຄົນພິເສດ ✧</div>
+<h1>Merry Christmas<br><span>ສຳລັບ ນາງຫຼ້າ ❤️</span></h1>
+<p class="sub">ກົດລູກບານເທິງຕົ້ນຄຣິດສະມາດເທື່ອລະໜ່ວຍເດີ້<br>ແຕ່ລະລູກມີຂໍ້ຄວາມນ້ອຍໆທີ່ຂ້ອຍຢາກບອກເຈົ້າ 🎁</p>
+</section>
+<section class="scene">
+<div class="tree-stage">
+<div class="tree">
+<div class="star">★</div><div class="layer l1"></div><div class="layer l2"></div><div class="layer l3"></div>
+<div class="garland"></div><div class="tree-lights"></div><div class="trunk"></div>
+<button class="ornament o1" data-message="ຂໍໃຫ້ທຸກມື້ຂອງເຈົ້າເຕັມໄປດ້ວຍຮອຍຍິ້ມ. ຮອຍຍິ້ມຂອງເຈົ້າງາມທີ່ສຸດ ❤️"></button>
+<button class="ornament o2" data-message="ຂອບໃຈທີ່ເຂົ້າມາເປັນສ່ວນໜຶ່ງໃນຊີວິດຂ້ອຍ. ເຈົ້າເຮັດໃຫ້ມື້ທຳມະດາກາຍເປັນມື້ພິເສດ."></button>
+<button class="ornament o3" data-message="ຂໍໃຫ້ຄວາມຝັນທຸກຢ່າງຂອງ ນາງຫຼ້າ ຄ່ອຍໆເປັນຈິງ. ຂ້ອຍຈະຄອຍເຊຍຢູ່ຂ້າງໆເຈົ້າ."></button>
+<button class="ornament o4" data-message="ບໍ່ວ່າຈະຜ່ານໄປຈັກປີ ຂ້ອຍກໍຢາກສ້າງຄວາມຊົງຈຳດີໆກັບເຈົ້າຕໍ່ໄປ. 💗"></button>
+<button class="ornament o5" data-message="ຂໍໃຫ້ຄຣິດສະມາດປີນີ້ອົບອຸ່ນ ແລະ ມີຄວາມສຸກ. ຮັກເຈົ້າເດີ!"></button>
+<button class="ornament o6" data-message="ຂໍ້ຄວາມສຸດທ້າຍ: ເຈົ້າຄືຂອງຂວັນທີ່ມີຄ່າທີ່ສຸດຂອງຂ້ອຍ. Merry Christmas, ນາງຫຼ້າ!"></button>
+</div>
+<div class="gift" id="gift" title="ເປີດຂອງຂວັນ">🎁</div>
+</div>
+<aside class="side-card">
+<h2>For my favorite person ✨</h2>
+<p>ສຸກສັນວັນຄຣິສມາສເດີ້ ປີນີ້ມີທັງມື້ທີ່ມ່ວນ ແລະ ມື້ທີ່ເມື່ອຍ ແຕ່ການມີເຈົ້າຢູ່ນຳ ເຮັດໃຫ້ທຸກມື້ງ່າຍຂຶ້ນຫຼາຍ<br><br>ຂໍໃຫ້ເຈົ້າມີຄວາມສຸກຫຼາຍໆ ໄດ້ເຮັດສິ່ງທີ່ຢາກເຮັດ ແລະ ຍິ້ມໄດ້ທຸກມື້ ຄຣິສມາສປີໜ້າ ເຮົາມາສະຫຼອງນຳກັນອີກເດີ້</p>
+<img class="photo" src="assets/couple.webp" alt="ຮູບຄູ່ຂອງພວກເຮົາ">
+<div class="controls">
+<button class="btn-red" id="giftBtn">ເປີດຂອງຂວັນ 🎁</button>
+<button class="btn-glass" id="allBtn">ສົ່ງຫົວໃຈ ❤️</button>
+</div>
+<div class="hint">✦ ກົດລູກບານເທິງຕົ້ນໄມ້ເພື່ອອ່ານຄຳອວຍພອນ</div>
+</aside>
+</section>
+<div class="bottom">
+Made with love, just for ນາງຫຼ້າ · Merry Christmas 🎄
+<div class="credit">
+<a href="https://commons.wikimedia.org/wiki/File:Jingle_Bells_(ISRC_USUAN1100187).mp3" target="_blank" rel="noopener noreferrer" style="color:#d8c6a5">Jingle Bells Kevin MacLeod (incompetech.com)</a>,
+<a href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="noopener noreferrer" style="color:#d8c6a5">CC BY 3.0</a>, via Wikimedia Commons.
+</div>
+</div>
+</div>
+<div class="musicbar"><button id="musicBtn">▶ ເປີດເພງ Jingle Bells</button><span id="musicLabel">Christmas music ♫</span></div>
+<audio id="music" loop preload="none" src="https://incompetech.com/music/royalty-free/mp3-royaltyfree/Jingle%20Bells%203.mp3"></audio>
+<div class="modal" id="modal"><div class="modal-box"><button class="close" id="close">✕</button><div class="big" id="modalIcon">💌</div><h3 id="modalTitle">ຂໍ້ຄວາມຈາກໃຈ</h3><p id="modalText"></p><button class="btn-red" id="modalOk">ຮັບຄວາມຮັກ ❤️</button></div></div>
+<script>
+const snow=document.getElementById('snow');
+for(let i=0;i<75;i++){const f=document.createElement('span');f.className='flake';f.textContent=Math.random()>.5?'❄':'•';f.style.left=Math.random()*100+'%';f.style.fontSize=(7+Math.random()*13)+'px';f.style.animationDuration=(7+Math.random()*13)+'s';f.style.animationDelay=(-Math.random()*18)+'s';f.style.setProperty('--wind',(Math.random()*120-60)+'px');snow.appendChild(f)}
+const modal=document.getElementById('modal'),modalText=document.getElementById('modalText');
+function showMessage(text,title='ຂໍ້ຄວາມຈາກໃຈ',icon='💌'){document.getElementById('modalTitle').textContent=title;document.getElementById('modalIcon').textContent=icon;modalText.textContent=text;modal.classList.add('show')}
+document.querySelectorAll('.ornament').forEach((b,i)=>b.addEventListener('click',()=>showMessage(b.dataset.message,'ຂໍ້ຄວາມທີ '+(i+1),'🎄')));
+function closeModal(){modal.classList.remove('show')}
+document.getElementById('close').onclick=closeModal;document.getElementById('modalOk').onclick=closeModal;modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+const giftMessage='ສຸກສັນວັນຄຣິສມາສເດີ້ ປີນີ້ມີທັງມື້ທີ່ມ່ວນ ແລະ ມື້ທີ່ເມື່ອຍ ແຕ່ການມີເຈົ້າຢູ່ນຳ ເຮັດໃຫ້ທຸກມື້ງ່າຍຂຶ້ນຫຼາຍ\n\nຂໍໃຫ້ເຈົ້າມີຄວາມສຸກຫຼາຍໆ ໄດ້ເຮັດສິ່ງທີ່ຢາກເຮັດ ແລະ ຍິ້ມໄດ້ທຸກມື້ ຄຣິສມາສປີໜ້າ ເຮົາມາສະຫຼອງນຳກັນອີກເດີ້';
+document.getElementById('gift').onclick=()=>showMessage(giftMessage,'ຂອງຂວັນຈາກຂ້ອຍ','🎁');
+document.getElementById('giftBtn').onclick=()=>showMessage(giftMessage,'ຂອງຂວັນຈາກຂ້ອຍ','🎁');
+document.getElementById('allBtn').onclick=()=>{for(let i=0;i<18;i++){setTimeout(()=>{const h=document.createElement('div');h.textContent='💗';h.style.cssText=`position:fixed;left:${Math.random()*100}vw;bottom:-20px;font-size:${18+Math.random()*24}px;z-index:40;pointer-events:none;transition:transform 3s linear,opacity 3s;`;document.body.appendChild(h);requestAnimationFrame(()=>{h.style.transform=`translate(${Math.random()*100-50}px,-${70+Math.random()*80}vh) rotate(40deg)`;h.style.opacity='0'});setTimeout(()=>h.remove(),3100)},i*90)}showMessage('ຂ້ອຍສົ່ງຫົວໃຈທັງໝົດນີ້ໃຫ້ເຈົ້າ! ❤️','A little love','💗')};
+const music=document.getElementById('music'),musicBtn=document.getElementById('musicBtn'),musicLabel=document.getElementById('musicLabel');
+musicBtn.addEventListener('click',async()=>{if(music.paused){try{await music.play();musicBtn.textContent='❚❚ ຢຸດເພງ';musicLabel.textContent='Now playing: Jingle Bells ♫'}catch(e){musicLabel.textContent='ກວດສອບອິນເຕີເນັດ ແລ້ວກົດອີກຄັ້ງ'}}else{music.pause();musicBtn.textContent='▶ ເປີດເພງ Jingle Bells';musicLabel.textContent='Christmas music ♫'}});
+</script>
+</body>
+</html>
